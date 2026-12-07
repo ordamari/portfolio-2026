@@ -1368,6 +1368,11 @@ html.js [data-focus-row] {
       0 0 0 1px rgb(34 224 255 / 0.06);
   }
 
+  .project-card:not(.is-image-first) .browser-float {
+    left: auto;
+    right: -24px;
+  }
+
   .browser-float img {
     display: block;
     width: 100%;

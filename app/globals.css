@@ -1209,6 +1209,18 @@ html.js [data-focus-row] {
   color: #f5b446;
 }
 
+.project-card.project-clay::before {
+  background: linear-gradient(225deg, rgb(208 101 78 / 0.5), rgb(139 108 255 / 0.25) 40%, rgb(255 255 255 / 0.06) 70%);
+}
+
+.project-clay .project-label {
+  color: #d0654e;
+}
+
+.project-clay .name-dot {
+  color: #d0654e;
+}
+
 .project-copy > p:not(.project-label) {
   margin: 16px 0 0;
   max-width: 52ch;
@@ -1291,6 +1303,13 @@ html.js [data-focus-row] {
 .art-amber {
   background:
     radial-gradient(ellipse 60% 60% at 35% 60%, rgb(245 180 70 / 0.1), transparent 70%),
+    radial-gradient(ellipse 50% 60% at 85% 30%, rgb(139 108 255 / 0.12), transparent 70%),
+    #070913;
+}
+
+.art-clay {
+  background:
+    radial-gradient(ellipse 60% 60% at 35% 60%, rgb(181 69 47 / 0.14), transparent 70%),
     radial-gradient(ellipse 50% 60% at 85% 30%, rgb(139 108 255 / 0.12), transparent 70%),
     #070913;
 }

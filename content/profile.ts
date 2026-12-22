@@ -162,6 +162,12 @@ export const profile = {
       width: 2140,
       height: 1150,
       alt: "Winnow home page",
+      frame: {
+        image: "/projects/winnow-builder.webp",
+        width: 2140,
+        height: 1150,
+        alt: "Winnow resume builder and AI tailor workbench",
+      },
     },
     {
       id: "zink",
